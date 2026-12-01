@@ -7,6 +7,8 @@ Analys av en hälsostudie (ålder, kön, längd, vikt, blodtryck, kolesterol, r�
 - `halsostudie_del1.ipynb` – Del 1: beskrivande statistik, simulering, konfidensintervall, hypotesprövning och power-simulering
 - `data/health_study_dataset.csv` – datasetet
 - `requirements.txt` – de paket som behövs
+- `halsostudie_del2.ipynb` – Del 2: funktioner, klass, linjär regression och utökad analys
+- `health_analyzer.py` – funktioner och klassen HealthAnalyzer
 
 ## Python-version
 
